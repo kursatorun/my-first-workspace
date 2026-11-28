@@ -349,6 +349,7 @@ a.contact-card:hover { transform: translateY(-4px); border-color: rgba(101, 167,
 }
 
 @media (max-width: 370px) {
+  body { min-width: 0; }
   .nav-links { gap: 10px; }
   .nav-links > a { font-size: 9px; }
   .nav-links .nav-cta { padding-inline: 7px; }
